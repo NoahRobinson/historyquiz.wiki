@@ -1,0 +1,3 @@
+# Quiz created
+## A quiz was created using a video tutorial. Link to tutorial: .
+### I spent around an hour watching a video of a guy as he made a simple javascript quiz game. Although copy and pasting the code would have been much easier, watching the guy as he taught me what the different functions in his code did, before actually creating the program, as I simultaneously typed along, allowed me to properly ingest what he coded, and will be extremely helpful when editing his code to do what I need later on. 
